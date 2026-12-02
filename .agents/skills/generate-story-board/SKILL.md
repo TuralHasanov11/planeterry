@@ -21,14 +21,14 @@ Requirements:
 
 Format:
 
-- Structure: a collection of scenes (images) with accompanying text (narration, dialogue, sound effects, etc.)
+- Structure: a collection of scenes with accompanying text (narration, dialogue, sound effects, etc.)
 - Length: 30 seconds
 
 Provide a complete, fun, professional, enticing storyboard that I can use immediately.
 
 Refer to our [character bible files](..\..\..\docs\characters) and [world building images](..\..\..\docs\world-building) for more insights.
 
-Generate the storyboard both as markdown file and collection of images representing the scenes (1 image per scene).
+Generate the storyboard as plain text file.
 
 Storyboard text should be no longer than 4000 words.
 
