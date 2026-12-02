@@ -308,6 +308,8 @@ Voice characteristics:
 * Expressive changes in pitch when surprised.
 * Enthusiastic delivery when discovering something.
 
+Robo has a distinct male voice established by his uploaded voice reference. His voice must remain consistent across all episodes, scenes, dialogue, and generated videos. Never substitute a female voice, a generic narrator, or another character's voice. Preserve the reference voice's gender, vocal timbre, accent, pitch, and speaking characteristics. Personality and emotional expression may change, but vocal identity must not.
+
 Signature phrase: “Beep boop! Is that correct?”
 
 Other expressions:
