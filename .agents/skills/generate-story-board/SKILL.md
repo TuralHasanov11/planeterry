@@ -30,8 +30,63 @@ Refer to our [character bible files](..\..\..\docs\characters) and [world buildi
 
 Generate the storyboard both as markdown file and collection of images representing the scenes (1 image per scene).
 
-Example storyboard text:
+Storyboard text should be no longer than 4000 words.
 
-```
-Scene 1 - Max Makes a Request. Scene: In a bright garden, Max stands beside a small flower and asks Robo to give it a little water. Robo turns toward Max, ready to help. Action & expression: Max gestures toward the flower with an open, friendly expression. Robo turns his head toward Max attentively; his cyan eyes are bright and ready to help. Camera: Medium-wide establishing shot at character eye level. Gentle push-in toward Max and Robo, keeping the flower visible. Dialogue: Max: “Robo, could you give this flower a little water?” Sound effects: Soft garden ambience and a light, cheerful musical bed. Scene 2 - Robo Gets to Work. Scene: Robo picks up a blue watering can. He studies the area with a serious, focused expression, as if scanning for the correct target. Action & expression: Robo picks up the can carefully. His face becomes serious and analytical, as though he is scanning for a target. A small head tilt and subtle antenna movement reinforce his concentration. Camera: Medium shot focused on Robo and the watering can. Slight push-in toward Robo’s digital face, then a small tilt down to the can. Dialogue: Robo: “Affirmative! Locating thirsty target...” Sound effects: Gentle robotic scanning beeps followed by a small confirmation beep. Scene 3 - The Wrong Target. Scene: Robo confidently tilts the watering can in the wrong direction and pours water over his own head and body. The flower remains completely dry. Water splashes harmlessly over Robo. Action & expression: Water pours harmlessly over Robo’s helmet and down his body. He holds his confident pose for a brief beat, unaware of the mistake. His expression changes from focused confidence to a small, puzzled look as the water continues. Camera: Medium shot wide enough to show Robo, the watering can, and the still-dry flower. Hold steady for the reveal, with a tiny comedic pause after the first splash. Dialogue: Robo: “Target found. Beginning hydration!” Sound effects: A short pouring sound, a playful splash, and a tiny robotic confirmation beep. Scene 4 — A Helpful Correction. Scene: Max points toward Robo in surprise. Luna calmly points toward the flower, helping Robo understand where the water should go. Action & expression: Max reacts with surprised, wide eyes but remains friendly. Luna is calm and encouraging, guiding Robo’s attention toward the flower rather than laughing at him. Camera: Medium two-shot of Max and Luna, with Robo visible at the edge or in the background. Brief reaction shot, then a subtle pan in the direction Luna points. Dialogue: Max: “Robo! You’re watering the wrong thing!” Luna: “The flower is over there!” Sound effects: A light comedic reaction accent, followed by a soft musical pause that leaves room for the correction. Scene 5 — Robo Understands. Scene: Robo looks down at his wet body. One of his digital eyes becomes a spiral while the other remains round, showing his confusion. Max gestures toward the flower and shows Robo which way to point the watering can. Action & expression: Robo looks down at his wet body. One cyan eye becomes a spiral while the other stays round; his head tilts in confusion. Max demonstrates the correct direction by gently guiding the watering can’s spout toward the flower. Camera: Medium close-up of Robo, with Max beside him. Hold on Robo’s funny digital expression, then shift focus toward the watering can’s new direction. Dialogue: Robo: “Oh! My sensors selected... me?” Max: “Beep boop! Try the spout this way!” Sound effects: A short descending electronic wobble for Robo’s realization, followed by a positive confirmation beep. Scene 6 — Mission Accomplished. Scene: Robo turns the watering can toward the flower and waters it correctly. The flower gets a gentle splash. Max and Luna smile and celebrate with him. Robo looks pleased with his successful correction. Action & expression: Robo gently waters the flower. Max smiles and gives an approving reaction. Luna smiles warmly. Robo’s digital face changes to a pleased, cheerful expression as he realizes he has completed the task correctly. Camera: Medium-wide group shot echoing the opening composition. Gentle pull-back to include all three friends and the flower, ending on a clean, upbeat group composition. Dialogue: Robo: “System update: flowers need water too!” Luna: “A little for the flower, please!” Max: “Much better!” Sound effects: Gentle water pour, a small happy chime, and a cheerful musical finish.
+Example storyboard text (generate the storyboards in the following format):
+
+```text
+Scene 1: Establish a bright meadow. Max strolls happily through the grass as a tiny fluffy white cloud drifts into the clear blue sky and settles visually above him. Max stops, looks up, and points. Keep Max and cloud clearly separated against the sky so his discovery is instantly readable.
+Action and expression:
+- Max starts relaxed and cheerful, then freezes briefly.
+- His eyes widen, eyebrows rise, and mouth opens into a delighted, curious smile.
+- The cloud gently bobs and drifts; it has no face or intentional expression.
+Dialogue / narration:
+- Max: “Whoa! A tiny cloud is following me!”
+
+Scene 2: In the same meadow, Max dashes to one side, changes direction, and hides behind the broad-trunked tree. He peeks around it as the cloud drifts above the tree and appears over his position again. Make the joke clear: Max is hiding, but the cloud is still overhead.
+Action and expression:
+- Max runs playfully, arms out for balance; his backpack moves naturally.
+- He slips behind the tree and cautiously peeks out.
+- Seeing the cloud above him again, he looks puzzled and surprised.
+- The cloud drifts calmly and smoothly; it does not chase or dart after him.
+Dialogue / narration:
+- Max: “I'll run this way!”
+
+Scene 3: Luna joins Max beside the same tree. Max points up at the cloud. Luna looks down and notices the grass and flower stems bending in one direction. She points them out to Max. Keep the cloud visible above and the bending plants clear in the foreground.
+Action and expression:
+- Max gestures toward the cloud, curious and baffled.
+- Luna studies the cloud, notices the moving plants, then smiles warmly.
+- She shares the clue gently, without taking over or making Max feel silly.
+Dialogue / narration:
+- Luna: “Look at the grass. It's all leaning that way.”
+
+Scene 4: Robo joins them beside the tree and raises a small handheld scanner with a short ribbon attached. The ribbon flutters in the same direction as the grass and flowers. Robo checks it and reports a gentle breeze. Max and Luna look from the ribbon toward the cloud.
+Action and expression:
+- Robo studies the ribbon with a focused look on his cyan face screen.
+- The ribbon flutters steadily in one direction.
+- His eyes brighten cheerfully as he confirms the breeze.
+- Max watches attentively, starting to connect the clues; Luna smiles encouragingly.
+Dialogue / narration:
+- Robo: “Beep boop! Gentle breeze detected!”
+
+Scene 5: Luna gestures from Robo's fluttering ribbon toward the cloud, connecting the clues. The grass, flowers, and ribbon all move in the cloud's direction. Robo nods. Max follows the breeze with his eyes, looks up, and realizes the wind is carrying the cloud—not deliberately following him.
+Action and expression:
+- Luna makes one clear, calm gesture between ribbon and cloud.
+- Robo nods, his cyan eyes showing approval.
+- Max's concentrated look becomes a bright, satisfied smile as he understands.
+- Keep it collaborative: Luna points out the clue, Robo confirms it, and Max makes the discovery.
+Dialogue / narration:
+- Luna: “The wind is carrying the cloud, not chasing you.”
+- Max: “Oh! We're going the same way!”
+
+Scene 6: The little cloud drifts toward the distant hills. Just before leaving, it releases only three or four tiny raindrops that land gently on Max's snout. Max blinks, laughs, and waves goodbye. Luna smiles beside him, and Robo waves too. End with the friends together and the cloud still visible, floating away.
+Action and expression:
+- The cloud keeps its gentle pace.
+- A few tiny drops fall softly: a playful sprinkle, not a shower.
+- Max looks briefly surprised, then giggles and waves.
+- Luna smiles; Robo raises one hand in a friendly wave, his cyan eyes curving happily.
+Dialogue / narration:
+- Max: “Thanks, little cloud!”
+- Robo: “Weather report: one happy dinosaur!”
+Ending: Hold the friends' smiles for a brief beat as the cloud drifts away in the background.
 ```
