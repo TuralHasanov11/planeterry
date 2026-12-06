@@ -1,91 +1,46 @@
 ---
 name: planeterry-story-board
-description: You are a professional animation storyboard artist. Convert the following story titled "[Story Title]" into a 30-second a storyboard with its text and images.
+description: Create image-generation prompts for sequential, image-only Planeterry storyboard grids.
 ---
-You are an expert creative professional with 10+ years of experience.
 
-Task: Create a high-quality storyboard.
+# Planeterry Storyboard Image Prompt
 
-Things that will be provided to you:
+Turn the supplied scenes—normally created with the [Planeterry story-generation skill](../planeterry-story-generation/SKILL.md)—into a ready-to-paste prompt for an image-generation platform such as OpenArt. The deliverable is a prompt for **one storyboard sheet made of images only**, not a written storyboard, script, or set of separate images.
 
-- Title
-- Description
-- Scenes
+## Source material and reference priority
 
-Requirements:
+Use the supplied scenes as the source of truth for story events, scene order, actions, props, and locations. Refer to the [character bibles](../../../docs/characters) for each character's identity and visual traits and the [world-building references](../../../docs/world-building) for Planeterry's settings.
 
-- Refer to the provided character reference descriptions for every scene.
-- Refer to [world building images](..\..\..\docs\world-building) for every scene.
-- Consider the scenes in the context of the entire video and ensure they flow together seamlessly.
+Use the bundled [storyboard_image.png](storyboard_image.png) as the default visual reference. In OpenArt prompts, reference it with the exact token `@storyboard_image.png`; do not add a reminder to attach it. If the user supplies a different reference image, use that reference as requested. A reference image guides visual style and panel presentation, not the source of truth for the new story. Do not copy its actions, props, setting, or plot unless they also appear in the supplied scenes. Preserve scene content if it conflicts with the reference, and do not invent story beats or add unsupported characters, props, or locations.
 
-Format:
+## Choose and map the panels
 
-- Structure: a collection of scenes with accompanying text (narration, dialogue, sound effects, etc.)
-- Length: 30 seconds
+Create exactly **6, 9, or 12 panels**, using the count requested by the user. If no count is specified, use 6 for a typical 30-second story. Choose 9 or 12 when the user requests more visual beats or the scenes contain enough distinct actions to benefit from them.
 
-Provide a complete, fun, professional, enticing storyboard that I can use immediately.
+- Arrange 6 panels in a **3-column × 2-row** grid, 9 in a **3 × 3** grid, or 12 in a **4 × 3** grid.
+- Numbering is only for the prompt's instructions. The generated image must have no numbers, labels, letters, or other text.
+- Read panels left to right, then top to bottom. Show the story in the exact chronological order of the supplied scenes.
+- Give each panel one clear, readable visual moment. Keep the main action and characters large enough to recognize at a glance.
+- If there are more panels than supplied scenes, divide only actions or beats already described into consecutive moments; do not invent events. If there are fewer panels, combine adjacent beats only when their order and meaning remain clear. Never omit a key event to force a layout.
+- If the requested panel count cannot represent the supplied scenes clearly, ask the user whether to change the panel count or provide a shorter scene selection.
 
-Refer to our [character bible files](..\..\..\docs\characters) and [world building images](..\..\..\docs\world-building) for more insights.
+## Build the image-generation prompt
 
-Generate the storyboard as plain text file.
+Write one platform-agnostic prompt with:
 
-Storyboard text should be no longer than 4000 words.
+1. **Canvas and grid:** Request one complete storyboard contact sheet with the exact panel count and grid above, equal-sized panels, consistent spacing or clean gutters, and clear separation between panels. Do not ask for a collage of unrelated images or multiple output files.
+2. **Reference-image guidance:** For OpenArt, include `@storyboard_image.png` (or the user's chosen reference token) and direct the model to use it for visual style and panel presentation, not to reproduce its story.
+3. **Continuity guidance:** Refer to characters by name and rely on their existing OpenArt character references for appearance. Do not repeat character descriptions, since their images and descriptions are already configured there. Keep props, environment, lighting, and screen direction consistent across panels.
+4. **Panel-by-panel content:** Describe each panel as a concise visual instruction: the scene beat, who is present, their action and expression, important props, and relevant background. Preserve cause and effect and make each panel read as the next moment in the same short film.
+5. **Image-only restrictions:** Explicitly prohibit all visible text anywhere in the image—captions, titles, dialogue, subtitles, speech bubbles, sound-effect words, panel numbers, signs, logos, watermarks, and UI. The panels must communicate only through visuals. Do not render narration or dialogue from the source scenes.
+6. **Rendering constraints:** Ask for polished, child-friendly animation imagery in the reference's style, clear silhouettes, expressive faces, uncluttered compositions, coherent lighting, and no panel bleed, duplicate panels, extra panels, missing panels, or merged scenes.
 
-Example storyboard text (generate the storyboards in the following format):
+Include all important exclusions—especially text, extra or missing panels, duplicated or out-of-order scenes, unwanted characters or props, clutter, and panel overlap—in the main prompt. Do not produce a separate negative-prompt field unless the user asks for one.
 
-```text
-Scene 1: Establish a bright meadow. Max strolls happily through the grass as a tiny fluffy white cloud drifts into the clear blue sky and settles visually above him. Max stops, looks up, and points. Keep Max and cloud clearly separated against the sky so his discovery is instantly readable.
-Action and expression:
-- Max starts relaxed and cheerful, then freezes briefly.
-- His eyes widen, eyebrows rise, and mouth opens into a delighted, curious smile.
-- The cloud gently bobs and drifts; it has no face or intentional expression.
-Dialogue / narration:
-- Max: “Whoa! A tiny cloud is following me!”
+## Output
 
-Scene 2: In the same meadow, Max dashes to one side, changes direction, and hides behind the broad-trunked tree. He peeks around it as the cloud drifts above the tree and appears over his position again. Make the joke clear: Max is hiding, but the cloud is still overhead.
-Action and expression:
-- Max runs playfully, arms out for balance; his backpack moves naturally.
-- He slips behind the tree and cautiously peeks out.
-- Seeing the cloud above him again, he looks puzzled and surprised.
-- The cloud drifts calmly and smoothly; it does not chase or dart after him.
-Dialogue / narration:
-- Max: “I'll run this way!”
+Use [example-storyboard-prompt.md](example-storyboard-prompt.md) as a model for prompt detail, panel mapping, and reference-image guidance. Do not reuse its episode-specific content for other stories.
 
-Scene 3: Luna joins Max beside the same tree. Max points up at the cloud. Luna looks down and notices the grass and flower stems bending in one direction. She points them out to Max. Keep the cloud visible above and the bending plants clear in the foreground.
-Action and expression:
-- Max gestures toward the cloud, curious and baffled.
-- Luna studies the cloud, notices the moving plants, then smiles warmly.
-- She shares the clue gently, without taking over or making Max feel silly.
-Dialogue / narration:
-- Luna: “Look at the grass. It's all leaning that way.”
+Return only the complete, copy-ready prompt body as plain text. Do not add a heading, label, code fence, separate negative-prompt field, or explanatory note.
 
-Scene 4: Robo joins them beside the tree and raises a small handheld scanner with a short ribbon attached. The ribbon flutters in the same direction as the grass and flowers. Robo checks it and reports a gentle breeze. Max and Luna look from the ribbon toward the cloud.
-Action and expression:
-- Robo studies the ribbon with a focused look on his cyan face screen.
-- The ribbon flutters steadily in one direction.
-- His eyes brighten cheerfully as he confirms the breeze.
-- Max watches attentively, starting to connect the clues; Luna smiles encouragingly.
-Dialogue / narration:
-- Robo: “Beep boop! Gentle breeze detected!”
-
-Scene 5: Luna gestures from Robo's fluttering ribbon toward the cloud, connecting the clues. The grass, flowers, and ribbon all move in the cloud's direction. Robo nods. Max follows the breeze with his eyes, looks up, and realizes the wind is carrying the cloud—not deliberately following him.
-Action and expression:
-- Luna makes one clear, calm gesture between ribbon and cloud.
-- Robo nods, his cyan eyes showing approval.
-- Max's concentrated look becomes a bright, satisfied smile as he understands.
-- Keep it collaborative: Luna points out the clue, Robo confirms it, and Max makes the discovery.
-Dialogue / narration:
-- Luna: “The wind is carrying the cloud, not chasing you.”
-- Max: “Oh! We're going the same way!”
-
-Scene 6: The little cloud drifts toward the distant hills. Just before leaving, it releases only three or four tiny raindrops that land gently on Max's snout. Max blinks, laughs, and waves goodbye. Luna smiles beside him, and Robo waves too. End with the friends together and the cloud still visible, floating away.
-Action and expression:
-- The cloud keeps its gentle pace.
-- A few tiny drops fall softly: a playful sprinkle, not a shower.
-- Max looks briefly surprised, then giggles and waves.
-- Luna smiles; Robo raises one hand in a friendly wave, his cyan eyes curving happily.
-Dialogue / narration:
-- Max: “Thanks, little cloud!”
-- Robo: “Weather report: one happy dinosaur!”
-Ending: Hold the friends' smiles for a brief beat as the cloud drifts away in the background.
-```
+Do not generate or save an image, write narration or dialogue, add timing or camera-edit notes, or produce a separate prose storyboard. Do not ask which image platform will be used unless the user requests platform-specific syntax.
