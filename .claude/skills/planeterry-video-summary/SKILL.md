@@ -11,7 +11,7 @@ Example summary:
 Join curious Max and clever Luna on a colorful meadow adventure! 
 When Max opens a mysterious rainbow box, the friends discover a red apple, a blue butterfly, a yellow star, a green leaf, and a purple flower. 
 Along the way, children can practice identifying five bright colors while following Max’s excited discoveries and Luna’s friendly clues. 
-At the end, Max proudly names every color, and the friends celebrate together. 
+Can Max remember every color by the end of the adventure? 
 Watch, learn, and explore with Planeterry!
 
 Follow Planeterry for more adventures:

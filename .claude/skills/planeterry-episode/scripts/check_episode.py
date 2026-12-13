@@ -6,7 +6,11 @@ import re
 import sys
 from pathlib import Path
 
-PROMPTS = ["storyboard-prompt.txt", "video-prompt.txt", "thumbnail-prompt.txt"]
+PROMPTS = {  # prompt file: its section in references.md
+    "storyboard-prompt.txt": "Storyboard",
+    "video-prompt.txt": "Video",
+    "thumbnail-prompt.txt": "Thumbnail",
+}
 FILES = ["scenes.md", *PROMPTS, "references.md", "titles.txt", "summary.txt"]
 VIDEO_PROMPT_LIMIT = 3200
 TITLE_LIMIT = 55
@@ -14,6 +18,7 @@ SUMMARY_WORDS = 150
 SECONDS = 30
 
 REFERENCE = re.compile(r"@\w+(?:\.[A-Za-z]\w*)*")
+SECTION = re.compile(r"^## (.+?)\s*$", re.MULTILINE)
 SCENE = re.compile(r"^## Scene \d+.*\((\d+)\s*[–-]\s*(\d+) seconds\)", re.MULTILINE)
 TITLE = re.compile(r"^[1-9]\. (.+)$", re.MULTILINE)
 RECOMMENDED = re.compile(r"^Recommended: [1-3] - \S", re.MULTILINE)
@@ -33,14 +38,27 @@ def check_episode(folder: Path, readme: Path) -> list[str]:
     if "video-prompt.txt" in texts:
         problems += check_video_prompt(texts["video-prompt.txt"])
     if "references.md" in texts:
-        listed = set(REFERENCE.findall(texts["references.md"]))
-        for name in PROMPTS:
-            for reference in sorted(set(REFERENCE.findall(texts.get(name, ""))) - listed):
-                problems.append(f"{name} uses {reference}, but references.md doesn't list it")
+        problems += check_references(texts)
     if "titles.txt" in texts:
         problems += check_titles(texts["titles.txt"])
     if "summary.txt" in texts:
         problems += check_summary(texts["summary.txt"], readme.read_text(encoding="utf-8"))
+    return problems
+
+
+def check_references(texts: dict[str, str]) -> list[str]:
+    _, *parts = SECTION.split(texts["references.md"])
+    sections = dict(zip(parts[::2], parts[1::2]))
+    problems = []
+    for name, section in PROMPTS.items():
+        if name not in texts:
+            continue
+        used = set(REFERENCE.findall(texts[name]))
+        listed = set(REFERENCE.findall(sections.get(section, "")))
+        for reference in sorted(used - listed):
+            problems.append(f"{name} uses {reference}, but references.md doesn't list it under {section}")
+        for reference in sorted(listed - used):
+            problems.append(f"references.md lists {reference} under {section}, but {name} doesn't use it")
     return problems
 
 
@@ -53,6 +71,8 @@ def check_scenes(text: str) -> list[str]:
     for number, (start, end) in enumerate(times, 1):
         if start != expected:
             problems.append(f"scenes.md: scene {number} starts at {start}, expected {expected}")
+        if end <= start:
+            problems.append(f"scenes.md: scene {number} ends at {end}, before it starts")
         expected = end
     if expected != SECONDS:
         problems.append(f"scenes.md: the last scene ends at {expected}, expected {SECONDS}")

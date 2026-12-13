@@ -25,6 +25,10 @@ def titles(*names, recommended="Recommended: 2 - it sounds like a mystery\n"):
     return "".join(f"{n}. {name}\n" for n, name in enumerate(names, 1)) + recommended
 
 
+def references(storyboard="@storyboard_image.png @Max", video="@Max @image1", thumbnail="@Max"):
+    return f"# References\n\n## Storyboard\n{storyboard}\n\n## Video\n{video}\n\n## Thumbnail\n{thumbnail}\n"
+
+
 class CheckEpisodeTest(unittest.TestCase):
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
@@ -37,7 +41,7 @@ class CheckEpisodeTest(unittest.TestCase):
             "storyboard-prompt.txt": "Six panels. Style of @storyboard_image.png. @Max waves.",
             "video-prompt.txt": VIDEO,
             "thumbnail-prompt.txt": "Vertical 9:16 thumbnail. @Max grins.",
-            "references.md": "`@Max` `@image1` `@storyboard_image.png`",
+            "references.md": references(),
             "titles.txt": titles("One?", "Two", "Three!"),
             "summary.txt": "Max waves.\n\n" + LINKS,
         }
@@ -96,11 +100,22 @@ class CheckEpisodeTest(unittest.TestCase):
     def test_unlisted_reference(self):
         self.assert_one(self.problems(video_prompt=VIDEO + " @Robo beeps."), "@Robo")
 
+    def test_reference_listed_for_another_prompt(self):
+        problems = self.problems(
+            thumbnail_prompt="Vertical 9:16. @Max and @Luna grin.",
+            references=references(video="@Max @Luna @image1"),
+            video_prompt=VIDEO + " @Luna nods.",
+        )
+        self.assert_one(problems, "thumbnail-prompt.txt uses @Luna")
+
+    def test_listed_reference_not_used(self):
+        self.assert_one(self.problems(references=references(thumbnail="@Max @Robo")), "@Robo")
+
     def test_reference_punctuation(self):
         self.assertEqual(
             self.problems(
                 video_prompt=VIDEO + " @Max's friend is @Luna. See @image1, then stop.",
-                references="`@Max` `@Luna` `@image1` `@storyboard_image.png`",
+                references=references(video="`@Max` `@Luna` `@image1`"),
             ),
             [],
         )
@@ -109,6 +124,7 @@ class CheckEpisodeTest(unittest.TestCase):
         self.assert_one(self.problems(scenes=scenes((0, 10), (12, 30))), "12")
         self.assert_one(self.problems(scenes=scenes((0, 10), (8, 30))), "8")
         self.assert_one(self.problems(scenes=scenes((0, 10), (10, 28))), "28")
+        self.assert_one(self.problems(scenes=scenes((0, 20), (20, 10), (10, 30))), "scene 2")
 
     def test_unicode(self):
         extra = " “It’s here” – 🦀"
@@ -118,7 +134,7 @@ class CheckEpisodeTest(unittest.TestCase):
                 storyboard_prompt="@Max waves." + extra,
                 video_prompt=VIDEO + extra,
                 thumbnail_prompt="@Max grins." + extra,
-                references="`@Max` `@image1`" + extra,
+                references=references(storyboard="@Max") + extra,
                 titles=titles("🦀" * 54, "It’s “Two”", "Three – here"),
                 summary="Max waves." + extra + "\n" + LINKS,
             ),
