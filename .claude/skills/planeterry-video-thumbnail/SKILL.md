@@ -1,5 +1,16 @@
 ---
 name: planeterry-video-thumbnail
-description: Generate a YouTube thumbnail for a video based on the business overview and channel positioning. The thumbnail should be visually appealing, relevant to the content, and entice viewers to click on the video.
+description: Write an image-generation prompt for a Planeterry video's YouTube thumbnail, for the user to run in OpenArt. Writes text only and never generates the image.
 ---
-Based on the title and the story of the video, create a visually appealing YouTube thumbnail that captures the essence of the video's content. The thumbnail should be relevant to the video's key themes and messages, and it should entice viewers to click on the video. Use colors, images, and text that align with the brand's identity and appeal to the target audience. You should reference the [character images](..\..\..\docs\characters) from to create a thumbnail that is both visually striking and informative. The thumbnail should be designed to stand out in search results and suggested video feeds, while also accurately representing the video's content.
+# Planeterry Thumbnail Prompt
+
+Write one copy-ready prompt for a thumbnail that captures the episode, based on its `scenes.md` and the recommended title in `titles.txt`. It should stand out in search results and suggested video feeds, make viewers want to watch, and represent the video accurately. Refer to the [character bibles](../../../docs/characters), [business overview](../../../docs/business-overview.md), and [channel positioning](../../../docs/channel-positioning.md).
+
+- Ask for one vertical 9:16 image in polished, colorful 3D children's animation style.
+- Choose one focal moment that raises the same question as the recommended title. Do not reveal the ending.
+- Use only the characters that moment needs, as `@Max`, `@Luna`, and `@Robo`. Do not describe their appearance again; their saved OpenArt references cover it.
+- Give the main character a large, clear expression that reads on a phone, with a simple background and strong contrast.
+- If text would help, ask for at most four short words in large, rounded letters, quoted exactly, and kept clear of faces and the image edges. Otherwise ask for no text.
+- Exclude logos, watermarks, extra characters, clutter, and anything frightening or misleading.
+
+Save only the prompt as `thumbnail-prompt.txt` in the episode's folder, `docs/episodes/episodeNNN/`. Do not generate the image.

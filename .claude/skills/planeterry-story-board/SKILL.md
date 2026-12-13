@@ -45,4 +45,15 @@ Return only the complete, copy-ready prompt body as plain text. Do not add a hea
 
 Do not generate or save an image, write narration or dialogue, add timing or camera-edit notes, or produce a separate prose storyboard. Do not ask which image platform will be used unless the user requests platform-specific syntax.
 
-Store the prompt in a single text file named `storyboard_prompt.txt` under relevant episode's folder episode{number}.
+Store the prompt in a single text file named `storyboard-prompt.txt` in the episode's folder, `docs/episodes/episodeNNN/`.
+
+## Refinement prompts
+
+When the user has generated a storyboard and wants something fixed, write a refinement prompt instead of a new storyboard prompt. The user attaches the storyboard they chose as `@image1`.
+
+- Name the panel by position, such as "the top-left panel", and say exactly what should change.
+- When a character looks wrong, refer to their saved reference (`@Max`, `@Luna`, or `@Robo`) and say the panel must match it.
+- Say that every other panel, the grid, the style, and the story order stay exactly as they are in `@image1`.
+- Keep it to a few sentences and cover only what the user asked for.
+
+Show the refinement prompt in the chat in a code block, and say which references to attach. Do not overwrite `storyboard-prompt.txt`.

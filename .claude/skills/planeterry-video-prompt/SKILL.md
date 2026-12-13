@@ -31,7 +31,9 @@ Start with a short overall direction covering the output's style, mood, duration
 - End with the supplied resolution and a clean final beat. Do not introduce extra actions or story elements to fill time.
 - Follow the exact structure described in example video prompt file.
 - Keep the character count of the video prompt under 3200 characters because OpenArt's some video models cannot take longer text inputs.
-- Store the prompt as a text file under relevant episode's folder episode{number}.
+- For OpenArt, use these reference names exactly: `@Max`, `@Luna`, `@Robo`, `@Island` for the Planeterry world, and `@image1` for the approved storyboard. Use only the ones the episode needs.
+- Include the exact text `9:16` and `30-second` in the overall direction.
+- Store the prompt as `video-prompt.txt` in the episode's folder, `docs/episodes/episodeNNN/`.
 
 ## Output quality and safety
 

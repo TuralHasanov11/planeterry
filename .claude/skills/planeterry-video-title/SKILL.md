@@ -4,7 +4,19 @@ description: Generate 3 YouTube titles for a video. The titles should be enticin
 ---
 The video is about a brief summary of the video's content, focusing on key themes and messages.
 
-Write 3 titles for it. A great title makes my viewer think "that's interesting for me, and I want to see that." It tells them it's for them, promises something they really enjoy viewing, and gives them a reason to click now like it should be enticing. It's short enough to read in a second on a phone, about 70 characters or less.
+Write 3 titles for it. A great title makes my viewer think "that's interesting for me, and I want to see that." It tells them it's for them, promises something they really enjoy viewing, and gives them a reason to click now like it should be enticing. It's short enough to read in a second on a phone: under 55 characters, counting spaces and emoji.
+
+Use a different pattern from the list below for each title. Never promise something the episode doesn't show. Recommend one title and give a short reason.
+
+Save them as `titles.txt` in the episode's folder, `docs/episodes/episodeNNN/`, in exactly this format:
+
+```text
+1. First title
+2. Second title
+3. Third title
+
+Recommended: 2 - short reason
+```
 
 ## Popular title patterns
 
