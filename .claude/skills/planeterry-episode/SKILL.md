@@ -57,7 +57,7 @@ Then write `references.md`, so the owner can attach the right things in OpenArt.
 
 | Name in prompt | What to attach in OpenArt |
 | --- | --- |
-| `@storyboard_image.png` | `storyboard_image.png` from the planeterry-story-board skill folder, for style only |
+| `@image1` | `storyboard_image.png` from the planeterry-story-board skill folder, for style only |
 | `@Max` | Saved character Max |
 
 Settings: landscape 16:9, 2 images

@@ -11,7 +11,7 @@ Turn the supplied scenes—normally created with the [Planeterry story-generatio
 
 Use the supplied scenes as the source of truth for story events, scene order, actions, props, and locations. Refer to the [character bibles](../../../docs/characters) for each character's identity and visual traits and the [world-building references](../../../docs/world-building) for Planeterry's settings.
 
-Use the bundled [storyboard_image.png](storyboard_image.png) as the default visual reference. In OpenArt prompts, reference it with the exact token `@storyboard_image.png`; do not add a reminder to attach it. If the user supplies a different reference image, use that reference as requested. A reference image guides visual style and panel presentation, not the source of truth for the new story. Do not copy its actions, props, setting, or plot unless they also appear in the supplied scenes. Preserve scene content if it conflicts with the reference, and do not invent story beats or add unsupported characters, props, or locations.
+Use the bundled [storyboard_image.png](storyboard_image.png) as the default visual reference. In OpenArt prompts, reference it with the exact token `@image1`, the name OpenArt gives an uploaded image; do not add a reminder to attach it. If the user supplies a different reference image, use that reference as requested. A reference image guides visual style and panel presentation, not the source of truth for the new story. Do not copy its actions, props, setting, or plot unless they also appear in the supplied scenes. Preserve scene content if it conflicts with the reference, and do not invent story beats or add unsupported characters, props, or locations.
 
 ## Choose and map the panels
 
@@ -29,7 +29,7 @@ Create exactly **6, 9, or 12 panels**, using the count requested by the user. If
 Write one platform-agnostic prompt with:
 
 1. **Canvas and grid:** Request one complete storyboard contact sheet with the exact panel count and grid above, equal-sized panels, consistent spacing or clean gutters, and clear separation between panels. Do not ask for a collage of unrelated images or multiple output files.
-2. **Reference-image guidance:** For OpenArt, include `@storyboard_image.png` (or the user's chosen reference token) and direct the model to use it for visual style and panel presentation, not to reproduce its story.
+2. **Reference-image guidance:** For OpenArt, include `@image1` (or the user's chosen reference token) and direct the model to use it for visual style and panel presentation, not to reproduce its story.
 3. **Continuity guidance:** Refer to characters by name and rely on their existing OpenArt character references for appearance. Do not repeat character descriptions, since their images and descriptions are already configured there. Keep props, environment, lighting, and screen direction consistent across panels.
 4. **Panel-by-panel content:** Describe each panel as a concise visual instruction: the scene beat, who is present, their action and expression, important props, and relevant background. Preserve cause and effect and make each panel read as the next moment in the same short film.
 5. **Image-only restrictions:** Explicitly prohibit all visible text anywhere in the image—captions, titles, dialogue, subtitles, speech bubbles, sound-effect words, panel numbers, signs, logos, watermarks, and UI. The panels must communicate only through visuals. Do not render narration or dialogue from the source scenes.
