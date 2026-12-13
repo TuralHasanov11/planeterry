@@ -2,5 +2,3 @@ Join Max, Luna, and Robo for a funny garden adventure! Max asks Robo to water a 
 
 Follow Planeterry for more adventures:
 YouTube: https://www.youtube.com/@Planeterrym
-Instagram: https://www.instagram.com/tural_hasanovth/
-TikTok: https://www.tiktok.com/@tural_hasanovth/
