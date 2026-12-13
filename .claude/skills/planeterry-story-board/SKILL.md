@@ -44,3 +44,5 @@ Use [example-storyboard-prompt.md](example-storyboard-prompt.md) as a model for 
 Return only the complete, copy-ready prompt body as plain text. Do not add a heading, label, code fence, separate negative-prompt field, or explanatory note.
 
 Do not generate or save an image, write narration or dialogue, add timing or camera-edit notes, or produce a separate prose storyboard. Do not ask which image platform will be used unless the user requests platform-specific syntax.
+
+Store the prompt in a single text file named `storyboard_prompt.txt` under relevant episode's folder episode{number}.

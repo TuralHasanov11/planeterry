@@ -2,7 +2,6 @@
 name: planeterry-video-prompt
 description: Create model-neutral video-generation prompts from Planeterry scenes.
 ---
-
 # Planeterry Video Prompt
 
 Turn scenes created with the [Planeterry story-generation skill](../planeterry-story-generation/SKILL.md) into a clear, copy-ready prompt for a video-generation model. This skill translates the supplied story into video instructions; it does not invent or rewrite the story.
@@ -30,6 +29,9 @@ Start with a short overall direction covering the output's style, mood, duration
 - Preserve dialogue exactly as supplied and attribute it to the correct character. Do not invent lines, narration, subtitles, or on-screen text. If speech is not provided, do not add it.
 - Include sound effects, ambience, and music only as described or requested. Match audio cues to visible actions; do not add music or sound that conflicts with user instructions or source scenes.
 - End with the supplied resolution and a clean final beat. Do not introduce extra actions or story elements to fill time.
+- Follow the exact structure described in example video prompt file.
+- Keep the character count of the video prompt under 3200 characters because OpenArt's some video models cannot take longer text inputs.
+- Store the prompt as a text file under relevant episode's folder episode{number}.
 
 ## Output quality and safety
 
