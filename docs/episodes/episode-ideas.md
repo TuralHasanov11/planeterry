@@ -5,6 +5,8 @@
 
 ### 1. The Moon’s Missing Slice
 
+**Used:** episode 006
+
 **Opening image/action:** Max sees a crescent Moon in the evening sky and points toward a completely round cardboard moon replica. “Where did the rest go?”
 
 **Character and want:** Max wants to repair the Moon and make it whole again.
@@ -22,6 +24,8 @@
 ---
 
 ### 2. The Shell Hotel
+
+**Used:** episode 007
 
 **Opening image/action:** Max finds a tiny hermit crab carrying an empty spiral shell across the shore, then discovers another shell beside it.
 
