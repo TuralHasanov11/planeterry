@@ -85,6 +85,8 @@
 
 ### 5. Robo’s Hat-Checking Algorithm
 
+**Used:** episode 009
+
 **Opening image/action:** A single yellow leaf lands on Luna’s head. Before she can remove it, Robo begins checking everything on the island for a “hat emergency.”
 
 **Character and want:** Robo wants to return all loose hats to their owners, because he has misunderstood “headwear lost and found.”

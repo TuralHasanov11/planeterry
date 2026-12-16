@@ -1,0 +1,17 @@
+Create one polished Planeterry storyboard contact sheet with exactly six equal-sized panels arranged in a precise 3-column × 2-row grid. Use clean, even gutters and a landscape sheet. Read panels left to right, then top to bottom. Use @image1 only as a reference for the bright, polished 3D animation style and clean panel presentation; do not copy its garden, actions, props, or story. Use the existing OpenArt character references for @Max, @Luna, and @Robo without changing or restating their appearances.
+
+Keep all panels in the same grassy yard in front of the wooden base camp, with a garden shelf and a picnic table behind, in warm afternoon light. Keep props consistent: one warm-yellow leaf, @Luna's yellow scarf, @Max's red-orange backpack, a small empty clay flowerpot, and an empty woven picnic basket. @Luna starts on the left, @Max in the middle, and @Robo on the right. Make each panel one clear moment in the same chronological story.
+
+Panel 1, top left: A yellow leaf rests on top of @Luna's head, and she looks up at it, amused. @Robo points at the leaf with wide thrilled eyes and a straight-up antenna.
+
+Panel 2, top middle: @Robo holds up @Max's red-orange backpack like a prize. @Max spins around with surprised wide eyes and open arms. @Luna, with the yellow leaf still on her head, raises one eyebrow as @Robo reaches for her scarf.
+
+Panel 3, top right: @Robo rolls forward with a tall tower on his head: the flowerpot, the basket, the backpack, and the scarf on top. @Max walks beside him with arms out, giggling. @Luna steps in front with one hand raised calmly.
+
+Panel 4, bottom left: @Luna wraps her scarf round her neck with a warm smile, while @Max slips his backpack onto his back. @Robo has only the flowerpot and basket on his head and a small question mark in his eyes.
+
+Panel 5, bottom middle: @Luna crouches beside @Robo and taps her own head with one finger. @Robo tilts his head back to look at her, thoughtful. In the background @Max sets the flowerpot on the garden shelf.
+
+Panel 6, bottom right: @Robo stands tall and proud with the yellow leaf now on top of his own head. @Luna laughs beside him with her head bare, and @Max giggles. End on a warm group moment.
+
+Show images only. Do not render dialogue, narration, captions, titles, subtitles, speech bubbles, sound-effect words, panel numbers, letters, signs, logos, watermarks, or interface elements anywhere. No extra or missing panels, duplicate panels, out-of-order scenes, merged moments, extra characters, unsupported props, or unrelated action. Keep silhouettes clear, expressions readable, compositions uncluttered, lighting coherent, and panel boundaries clean with no overlap or bleed. Nothing breaks or falls.
