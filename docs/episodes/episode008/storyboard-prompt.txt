@@ -1,0 +1,17 @@
+Create one polished Planeterry storyboard contact sheet with exactly six equal-sized panels arranged in a precise 3-column × 2-row grid. Use clean, even gutters and a landscape sheet. Read panels left to right, then top to bottom. Use @image1 only as a reference for the bright, polished 3D animation style and clean panel presentation; do not copy its garden, actions, props, or story. Use the existing OpenArt character references for **@Max** , **@Luna** , and **@Robo** without changing or restating their appearances.
+
+Keep all panels on the same pebbly bank beside a shallow clear stream, with green trees behind and soft morning light. A wide flat gray boulder sits in the middle and acts as the table. Keep props consistent: a short smooth twig used as the tapping stick, **@Luna** ’s thin flat pale blue-gray pebble, **@Robo** ’s big chunky dull gray stone, **@Max** ’s round fat colorful stones including one purple stone with gold flecks, and later five thin flat stones in pale blue, sand, sage green, rose, and slate. **@Luna** stays on the left, **@Max** in the middle, and **@Robo** on the right. Make each panel one clear moment in the same chronological story.
+
+Panel 1, top left: **@Luna** pinches the edge of her thin flat pebble and taps it with the twig, delighted, ears lifted. **@Robo** beside her holds his big gray stone with a puzzled look. Make both stones easy to see.
+
+Panel 2, top middle: **@Luna** holds up five fingers. **@Max** pours a pile of round, fat, colorful stones onto the boulder and proudly holds up the purple stone with gold flecks. **@Robo** watches with his twig ready.
+
+Panel 3, top right: **@Max** taps a row of round stones on the boulder with a twig and looks puzzled. **@Robo** raises one hand and sweeps a soft cyan light over the row.
+
+Panel 4, bottom left: **@Robo** has set a thin flat gray stone and a fat round brown stone side by side on the boulder, with two equal glowing cyan bars above them and no numbers. His eyes are spirals. **@Luna** leans in with a raised eyebrow, and **@Max** points at the two stones.
+
+Panel 5, bottom middle: Two parallel twigs lie on the boulder with five thin flat stones resting across them, from smallest on the left to biggest on the right. **@Max** grins with his arms lifted. **@Luna** smiles proudly and **@Robo** nods.
+
+Panel 6, bottom right: **@Luna** taps the last stone, a round fat purple stone with gold flecks placed at the end of the row, and laughs. **@Max** grins proudly and **@Robo** sways happily. End on a warm group moment.
+
+Show images only. Do not render dialogue, narration, captions, titles, subtitles, speech bubbles, sound-effect words, panel numbers, letters, signs, logos, watermarks, or interface elements anywhere. No extra or missing panels, duplicate panels, out-of-order scenes, merged moments, extra characters, unsupported props, or unrelated action. Keep silhouettes clear, expressions readable, compositions uncluttered, lighting coherent, and panel boundaries clean with no overlap or bleed. Nobody breaks or throws a stone; stones are only tapped gently with a twig.

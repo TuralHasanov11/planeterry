@@ -45,6 +45,8 @@
 
 ### 3. The Pebble Orchestra
 
+**Used:** episode 008
+
 **Opening image/action:** Luna taps a flat pebble, producing a clear high sound. Robo taps a large stone, producing a low thud.
 
 **Character and want:** Luna wants to find five stones that can play a simple tune.
