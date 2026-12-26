@@ -1,0 +1,17 @@
+Create one polished Planeterry storyboard contact sheet with exactly six equal-sized panels arranged in a precise 3-column × 2-row grid. Use clean, even gutters and a landscape sheet. Read panels left to right, then top to bottom. Use @image1 only as a reference for the bright, polished 3D animation style and clean panel presentation; do not copy its garden, actions, props, or story. Use the existing OpenArt character references for @Max, @Luna, and @Robo without changing or restating their appearances.
+
+Keep all panels on the same sunny forest trail beside a shallow stream, with a sandy path, ferns, and tall trees, in bright dappled morning light. Keep props consistent: one smooth rounded gray rock about as tall as @Max with a mossy patch on one side, one small yellow flower, and one tiny orange-red thumb-sized crab that appears only from panel 3 onward. Make each panel one clear moment in the same chronological story.
+
+Panel 1, top left: @Max bows politely to the gray rock with one short arm across his belly, hopeful. @Luna walks in from the left and tilts her head, amused. The rock does nothing.
+
+Panel 2, top middle: @Max crouches and sets the yellow flower on the ground beside the rock, whispering to it. @Robo rolls in from the right and sweeps a soft cyan scan light over the rock.
+
+Panel 3, top right: @Max stands and holds out one arm toward the rock like an invitation. Behind the rock, in the gap by the stream bank, a tiny orange-red crab claw twitches. @Luna notices it with pricked ears and narrowed, curious eyes.
+
+Panel 4, bottom left: @Max tiptoes around the side of the rock and gasps with wide eyes as a tiny claw pokes over the rock's edge. @Luna points calmly. @Robo lifts one hand, proud of his answer.
+
+Panel 5, bottom middle: Low angle at crab level. @Luna and @Max crouch side by side, waving slowly. Over the rock's edge, the tiny crab raises one claw and waves back.
+
+Panel 6, bottom right: The tiny crab stands in front of the rock, holding the yellow flower up in one claw. @Max bows to it with a huge smile, @Luna laughs warmly, and @Robo's eyes glow happily. End on a warm group moment.
+
+Show images only. Do not render dialogue, narration, captions, titles, subtitles, speech bubbles, sound-effect words, panel numbers, letters, signs, logos, watermarks, or interface elements anywhere. No extra or missing panels, duplicate panels, out-of-order scenes, merged moments, extra characters, unsupported props, or unrelated action. Nobody touches or grabs the crab. Keep silhouettes clear, expressions readable, compositions uncluttered, lighting coherent, and panel boundaries clean with no overlap or bleed.

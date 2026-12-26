@@ -125,6 +125,8 @@
 
 ### 7. Max’s Polite Rock
 
+**Used:** episode 011
+
 **Opening image/action:** Max bows to a smooth gray rock beside the trail. The rock makes no response.
 
 **Character and want:** Max wants to know whether the rock is shy.
