@@ -65,6 +65,8 @@
 
 ### 4. The Warm Tidepool Clock
 
+**Used:** episode 010
+
 **Opening image/action:** Max places one paw in a tidepool, pulls it out, and says, “It’s warm like soup!”
 
 **Character and want:** Robo wants to measure how quickly tidepool water heats during the day.

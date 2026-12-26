@@ -1,0 +1,17 @@
+Create one polished Planeterry storyboard contact sheet with exactly six equal-sized panels arranged in a precise 3-column × 2-row grid. Use clean, even gutters and a landscape sheet. Read panels left to right, then top to bottom. Use @image1 only as a reference for the bright, polished 3D animation style and clean panel presentation; do not copy its garden, actions, props, or story. Use the existing OpenArt character references for @Max, @Luna, and @Robo without changing or restating their appearances.
+
+Keep all panels on the same rocky shore with two tidepools side by side: a wide, shallow, bright turquoise sunny pool on the left, and a deeper, darker pool under a big overhanging rock on the right, with a small orange starfish resting in the dark pool. Keep props consistent: @Robo's two matching measuring wands, each with a glowing color bar (blue for cool, orange for warm), and a flat rock for sitting on. Make each panel one clear moment in the same chronological story.
+
+Panel 1, top left: @Max sits at the edge of the sunny pool, holds up one wet paw, and grins with wide eyes. @Robo lowers a measuring wand into the water beside him, and its color bar glows orange. Bright midday sun.
+
+Panel 2, top middle: @Max yanks a wet paw back from the dark pool with a shiver. @Robo holds a wand over the water, and its color bar glows blue. His eyes squint in puzzlement. The sunny pool sparkles behind them.
+
+Panel 3, top right: @Luna crouches between the two pools and looks from one to the other, curious. @Max stands on the left, thinking. @Robo's antenna is pinging up on the right. Bright sun on the left pool and deep shade on the right pool.
+
+Panel 4, bottom left: @Luna, @Max, and @Robo sit in a row on the flat rock above the pools. @Luna has a finger to her lips, @Max wiggles and counts on his fingers, and @Robo has one wand in each pool, with both color bars glowing. The sun glitters on the left pool.
+
+Panel 5, bottom middle: @Robo holds up both wands side by side, one glowing bright orange and one glowing blue, with his eyes lit up. @Luna nods proudly behind him. @Max dips a paw in one pool with a funny scrunched face.
+
+Panel 6, bottom right: Seen from above, @Max, @Luna, and @Robo lean over the edge of the dark pool, watching the small orange starfish on the bottom. @Max keeps his paws on his own knees. The starfish has moved one arm slightly. End on a calm, warm group moment.
+
+Show images only. Do not render dialogue, narration, captions, titles, subtitles, speech bubbles, sound-effect words, panel numbers, letters, numbers on the wands, signs, logos, watermarks, or interface elements anywhere. No extra or missing panels, duplicate panels, out-of-order scenes, merged moments, extra characters, extra animals, unsupported props, or unrelated action. Keep silhouettes clear, expressions readable, compositions uncluttered, lighting coherent, and panel boundaries clean with no overlap or bleed. Nobody touches or moves the starfish.
